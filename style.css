@@ -1,0 +1,140 @@
+@import url("https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: inherit;
+  font-family: "Karla", sans-serif;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-size: 1rem;
+  background-color: hsl(218, 22%, 67%);
+  color: hsl(218, 22%, 67%);
+}
+
+.container-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-areas:
+    "one one"
+    "two three";
+  overflow: hidden;
+  border-radius: 8px;
+  max-width: 700px;
+}
+
+.join-container {
+  grid-area: one;
+  background-color: hsl(204, 43%, 93%);
+  padding: 2.5rem;
+}
+
+.join-container h1 {
+  color: hsl(179, 62%, 43%);
+  font-size: 1.5rem;
+  margin-bottom: 1.2rem;
+}
+
+.join-container h2 {
+  color: hsl(71, 73%, 54%);
+  margin-bottom: 0.75rem;
+}
+
+.join-container p {
+  line-height: 1.6;
+  width: 90%;
+}
+
+.subs-container {
+  grid-area: two;
+  background-color: hsl(179, 62%, 43%);
+  padding: 2.1rem;
+}
+
+.subs-container h2 {
+  color: hsl(204, 43%, 93%);
+  font-size: 1.1rem;
+  margin-bottom: 1.2rem;
+}
+
+.subs-container .price-container {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+/*   margin-bottom: 0.65rem; */
+}
+
+.price-container h3 {
+  color: hsl(204, 43%, 93%);
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.price-container .light-gray {
+  color: hsla(204, 43%, 93%, 0.5);
+  margin-top: 20px;
+}
+
+.subs-container p {
+  color: hsl(204, 43%, 93%);
+  margin-bottom: 1.5rem;
+}
+
+.sign-btn {
+  background-color: hsl(71, 73%, 54%);
+  color: hsl(204, 43%, 93%);
+  border: none;
+  border-radius: 5px;
+  padding: 14px;
+  width: 90%;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.sign-btn:hover{
+    background-color: hsl(204, 43%, 93%);
+    color: hsl(71, 73%, 54%);
+}
+
+.why-container {
+  grid-area: three;
+  background-color: #4abebd;
+  padding: 2rem;
+}
+
+.why-container h2 {
+  color: hsl(204, 43%, 93%);
+  margin-bottom: 1rem;
+}
+
+.why-container p {
+  color: hsla(204, 43%, 93%, 0.4);
+  width: 75%;
+  line-height: 1.6;
+}
+
+
+@media (max-width:768px){
+    body{
+        padding: 1rem;
+    }
+
+    .container-grid{
+        grid-template-columns: 1fr;
+        grid-template-areas: "one" "two" "three";
+    }
+
+    .join-container p{
+        width: 100%;
+    }
+
+    .sign-btn{
+        width: 100%;
+    }
+}
